@@ -1,0 +1,5 @@
+.cursor/hooks/state/
+.dart_tool/
+.idea/
+reference/
+docs/
